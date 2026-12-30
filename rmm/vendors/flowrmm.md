@@ -5,7 +5,7 @@ type: rmm
 - id: flowrmm
 - website: https://flowrmm.com/
 - defaultVisible: false
-- last_updated_date: 2026-12-29
+- last_updated_date: 2026-12-30
 
 ### Features
 - parent: FlowDevs LLC
@@ -15,23 +15,25 @@ type: rmm
 - public_private: Private
 - acquisition: None
 
-- cloud: false
-- on_premises: true
-  > Self-hosted in your own Microsoft Azure subscription (deployed via Microsoft Marketplace).
-- db_access: true
-  > Runs in the customer's own Azure subscription; customer owns the infrastructure and database.
+- cloud: true
+  > Customer-owned Azure deployment via Microsoft Marketplace, not shared vendor-hosted SaaS. Portal, API, database and supporting resources run in the customer's Azure subscription.
+- on_premises: false
+  > No on-premises deployment; the supported deployment is customer-owned Azure.
+- db_access: false
+  > This field describes on-premises database access. The customer owns the Azure infrastructure and database in the supported cloud deployment.
 - hybrid: false
 - multi_tenant: true
 - white_label: false
 
-- patch_management: true
-  > Windows and Linux OS updates, rollout rings with gates, and scheduled third-party app updates (Windows/Linux; partial macOS).
+- patch_management: Add-on
+  > Optional paid module. Windows and Linux OS updates, rollout rings with gates, and scheduled third-party app updates (Windows/Linux; partial macOS).
 - remote_access: true
   > Browser-based Remote Console / Take Control with governed approval and audit trail.
 - monitoring: true
 - run_scripts: true
   > PowerShell and Bash/shell actions with human-in-the-loop approval gates and audit receipts.
-- mobile_app: false
+- mobile_app: true
+  > FlowSuite Business Android companion for computers, alerts, approvals, authorized remote sessions and FlowPSA ticket work. Available on Google Play.
 - api_access: true
   > Operator REST API and MCP server with bounded API keys.
 - self_service_portal: true
@@ -147,7 +149,7 @@ type: rmm
 - tiered_pricing: false
 - all_inclusive: false
 - free_trial: true
-  > 30-day free trial via Microsoft Marketplace, up to 100 endpoints, no purchase, runs alongside your current RMM.
+  > 30-day software trial via Microsoft Marketplace, up to 100 endpoints, no software purchase required; runs alongside your current RMM. Microsoft bills Azure infrastructure separately.
 - money_back: false
 - contract_required: false
 - minimum_commitment: true
