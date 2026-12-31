@@ -4,7 +4,8 @@ type: vuln
 ## Varaxon Scan Hub
 - id: varaxon_scan_hub
 - website: https://varaxontech.com/
-- defaultVisible: true
+- last_updated_date: 2026-12-31
+- defaultVisible: false
 
 ### Features
 - cloud: true
@@ -16,12 +17,10 @@ type: vuln
 - api_access: true
   > Upload API: send a scan file from a script and get the report back. Keys can be limited to chosen clients, set to read only, given an expiry date and rotated.
 - agent_based: false
-- agentless: true
-  > Nothing is installed on endpoints. Scan Hub reads results from the scanners you already run.
 - asset_inventory: Limited
   > A software inventory per client, built from the scan results.
-- vulnerability_scanning: false
-  > Not a scanner. It reads exports from Nessus, Greenbone/OpenVAS, Qualys, Rapid7, Nuclei, Burp and Microsoft Defender, plus other CSV, XML and JSON files and PDF scan reports.
+- vulnerability_scanning: Requires scanner
+  > You need your own scanner; Scan Hub does not scan. It reads exports from Nessus, Greenbone/OpenVAS, Qualys, Rapid7, Nuclei, Burp and Microsoft Defender, plus other CSV, XML and JSON files and PDF scan reports.
 - network_scanning: false
 - web_app_scanning: false
 - scheduled_scanning: Limited
