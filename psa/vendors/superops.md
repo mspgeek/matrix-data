@@ -7,7 +7,7 @@ type: psa
 - id: superops_psa
 - website: https://superops.com/psa-software
 - defaultVisible: true
-- last_updated_date: 3/22/2025
+- last_updated_date: 2026-12-31
 
 ### Features
 
@@ -38,3 +38,12 @@ type: psa
 - rmm_integration: true
 - accounting_integration: true
 - email_integration: true
+- sla_notification: true
+- services_catalog: true
+- ai_ticketing: true
+- contract_support: true
+- inventory_management: true
+- project_templates: true
+- project_tasks: true
+- project_billing: true
+- kanban_views: true

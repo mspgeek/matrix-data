@@ -5,7 +5,7 @@ type: psa
 - id: halo_psa
 - website: https://halopsa.com/
 - defaultVisible: true
-- last_updated_date: 2025-01-22
+- last_updated_date: 2026-12-31
 
 ### Features
 - multi_tenant: true
@@ -19,7 +19,7 @@ type: psa
 - timesheet_approval: true
 - project_management: true
 - task_tracking: true
-- gantt_charts: Limited
+- gantt_charts: true
 - invoice_creation: true
 - recurring_billing: true
 - expense_tracking: true
@@ -34,4 +34,14 @@ type: psa
 - founded: 2001
 - headquarters: London, United Kingdom
 - public_private: Private
-- acquisition: None 
+- acquisition: None
+- custom_sla: true
+- sla_notification: true
+- sla_reports: true
+- client_portal: true
+- inventory_management: true
+- contract_support: true
+- contract_renewal: true
+- billing_rates: true
+- project_templates: true
+- project_tasks: true

@@ -3,8 +3,9 @@ type: psa
 
 ## ConnectWise Manage/PSA
 - id: connectwise_manage
-- website: https://www.connectwise.com/platform/business-management/psa-software
+- website: https://www.connectwise.com/platform/psa
 - defaultVisible: true
+- last_updated_date: 2026-12-31
 
 ### Features
 - parent: Thoma Bravo
@@ -33,4 +34,13 @@ type: psa
 - dashboards: true
 - rmm_integration: true
 - accounting_integration: true
-- email_integration: true 
+- email_integration: true
+- dispatch: true
+- custom_sla: true
+- ticket_priorities: true
+- ai_ticketing: true
+- contract_support: true
+- invoicing_review: true
+- project_templates: true
+- project_tasks: true
+- project_billing: true

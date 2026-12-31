@@ -5,6 +5,7 @@ type: psa
 - id: autotask_psa
 - website: https://www.datto.com/products/autotask-psa/
 - defaultVisible: true
+- last_updated_date: 2026-12-31
 
 ### Features
 - parent: Insight Partners
@@ -33,4 +34,10 @@ type: psa
 - dashboards: true
 - rmm_integration: true
 - accounting_integration: true
-- email_integration: true 
+- email_integration: true
+- cloud: true
+- agent_calendar: true
+- ticket_priorities: true
+- ai_ticketing: true
+- inventory_management: true
+- contract_support: true

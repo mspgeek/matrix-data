@@ -3,8 +3,9 @@ type: psa
 
 ## Syncro
 - id: syncro
-- website: https://syncromsp.com/
+- website: https://syncrosecure.com/
 - defaultVisible: true
+- last_updated_date: 2026-12-31
 
 ### Features
 - parent: Syncro
@@ -33,4 +34,17 @@ type: psa
 - dashboards: true
 - rmm_integration: Built-in RMM
 - accounting_integration: true
-- email_integration: true 
+- email_integration: true
+- email_to_ticket: true
+- dispatch: true
+- canned_responses: true
+- custom_fields: true
+- ai_ticketing: true
+- company_management: true
+- contact_management: true
+- asset_management: true
+- client_portal: true
+- portal_customization: true
+- inventory_management: true
+- payment_gateways: true
+- project_tasks: true
