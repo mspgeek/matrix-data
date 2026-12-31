@@ -7,6 +7,11 @@ on:
       - '.github/workflows/matrix-compatibility.yml'
       - 'scripts/test-markdown.js'
 
+# Least privilege: read the code, and comment on the pull request
+permissions:
+  contents: read
+  pull-requests: write
+
 jobs:
   # Check if matrix data or parser was changed
   check-changes:
@@ -44,10 +49,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '20'
-          cache: 'npm'
-      
-      - name: Install dependencies
-        run: npm ci
       
       - name: Verify matrix data is available
         run: |
@@ -140,7 +141,9 @@ jobs:
           FULL_SCAN: ${{ steps.changed-files.outputs.full_scan }}
       
       - name: Comment PR with results
-        if: github.event_name == 'pull_request'
+        # Pull requests from forks get a read-only token, so commenting would fail
+        # the job. Their results are still in the job log and the uploaded artifact.
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         uses: actions/github-script@v7
         with:
           script: |
