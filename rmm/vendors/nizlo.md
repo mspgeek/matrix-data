@@ -4,7 +4,7 @@ type: rmm
 ## Nizlo
 - id: nizlo_rmm
 - website: https://nizlo.com/
-- last_updated_date: 11/2/2026
+- last_updated_date: 2026-11-21
 - defaultVisible: false
 
 ### Features
@@ -25,7 +25,8 @@ type: rmm
 - run_scripts: true
 - mobile_app: true
   > Nizlo provides technician apps for iPhone and Android to view customers, endpoint health, and alerts.
-- api_access: false
+- api_access: true
+  > Nizlo exposes a tenant-scoped `/api/v1` management API through permission-limited personal access tokens, signed outbound webhooks, and a public OpenAPI 3.1 contract. Service accounts are not currently available.
 - self_service_portal: false
 - reporting: true
 - automation: true
@@ -37,7 +38,7 @@ type: rmm
 
 - powershell: true
 - bash: Limited
-  > The Linux x64 and ARM64 monitoring preview supports reviewed Bash jobs; Windows PowerShell and CMD remain the primary remote job paths.
+  > The Ubuntu 24.04 LTS x64/ARM64 agent supports monitoring, health, inventory, service controls, reviewed Bash jobs, and permission-gated terminal access. Linux remote desktop, patch management, and backup are not currently available; Windows PowerShell and CMD remain the primary remote job paths.
 - python: false
 - script_library: true
 - script_scheduling: true
@@ -141,6 +142,7 @@ type: rmm
   > Core and Scale include unlimited RMM endpoints; backup endpoints have separate allowances and pricing.
 - per_user: false
 - per_technician: true
+  > Plans are priced per workspace and include one technician and unlimited RMM endpoints. Additional technicians are charged individually. See https://nizlo.com/pricing (checked November 25, 2026).
 - tiered_pricing: true
 - all_inclusive: false
 - free_trial: true
