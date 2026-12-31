@@ -13,23 +13,29 @@ This file contains features specific to Professional Services Automation (PSA) p
 | public_private | Public/Private | Whether the company is publicly traded or privately held |
 | acquisition | Acquisition | Details about any acquisitions |
 
-
-
 ## Architecture
 
 | ID | Name | Description |
 |----|------|-------------|
 | cloud | Cloud | Cloud-based deployment option |
 > Cloud-based deployments are hosted by the vendor and typically require no infrastructure management.
+
+| ID | Name | Description |
+|----|------|-------------|
 | cloud_native | Cloud-Native | Built only cloud-accessible. "Microservices" or similar architecture. |
 | on_premises | On Premises | On-premises deployment option |
 > On-premises deployments are installed on your own infrastructure and may require more maintenance.
+
+| ID | Name | Description |
+|----|------|-------------|
 | db_access | On Premises Database Access | Direct access to the database in on-premises deployments |
 > Database access can be important for custom reporting and integration with other systems.
+
+| ID | Name | Description |
+|----|------|-------------|
 | cloud_db | Cloud DB Access | Direct Access to the database in a cloud-deployment |
 | hybrid | Hybrid | Supports both cloud and on-premises deployment options |
 | white_label | White Label | Ability to rebrand the solution with your own branding |
-
 
 ## Core Functionality
 
@@ -41,7 +47,6 @@ This file contains features specific to Professional Services Automation (PSA) p
 | multi_timezone | Multi-Timezone Support | The ability to support multiple (global) timezones all at once from the end-user to the technician. |
 | multi_language_support | Multi-Language Support | Supports multiple languages or the ability to create your own language pack. |
 | global_search | Global Search | Search globally from any area of the application, with options to filter down specifics. |
-
 
 ## Ticketing
 
@@ -145,7 +150,6 @@ This file contains features specific to Professional Services Automation (PSA) p
 | product_availability | Product Availability | Check product availability |
 | product_ordering | Product Ordering | Order products from suppliers |
 | product_receiving | Product Receiving | Receive and process product orders |
-| product_returns | Product Returns | Handle product returns and refunds |
 | product_warranty | Product Warranty | Track product warranty periods |
 | product_distribution | Product Sourcing & Pricing | Sourcing of products, pricing and availability built-in (Etilize) |
 | general_ledger | General Ledger Configuration | Configure general ledger settings |
@@ -176,25 +180,16 @@ This file contains features specific to Professional Services Automation (PSA) p
 | invoice_currency | Invoice Currency | Support for multiple currencies |
 | invoice_consolidation | Invoice Consolidation | Consolidate multiple invoices |
 | invoice_voiding | Invoice Voiding | Void invoices |
-| invoice_reversal | Invoice Reversal | Reverse invoices |
 | invoice_credit | Invoice Credit | Create credit invoices |
-| invoice_debit | Invoice Debit | Create debit invoices |
 | invoice_adjustment | Invoice Adjustment | Adjust invoice amounts |
-| invoice_correction | Invoice Correction | Correct invoice errors |
 | invoice_email | Invoice Email | Email invoices to clients |
 | invoice_notes | Invoice Notes | Add notes and comments to invoices |
 | invoice_approvals | Invoice Approvals | Approval workflows for invoice decisions |
 | invoice_import_export | Invoice Import/Export | Import/export invoice data |
-| invoice_permissions | Invoice Permissions | Granular permissions for invoice access |
 | invoice_audit_trail | Invoice Audit Trail | Track all changes and activities in invoicing |
-| payment_processing | Payment Processing | Process payments from clients either built-in or through third-party |
 | payment_gateways | Payment Gateways | Integration with payment gateways |
-| payment_automation | Payment Automation | Automate payment processing |
 | payment_scheduling | Payment Scheduling | Schedule payment processing |
 | payment_notifications | Payment Notifications | Notifications for payment events |
-| payment_notes | Payment Notes | Add notes and comments to payments |
-| payment_import_export | Payment Import/Export | Import/export payment data |
-| payment_security | Payment Security | Security controls for payment access |
 | payment_audit_trail | Payment Audit Trail | Track all changes and activities in payments |
 
 ## Dashboards/Reports/KPIs
@@ -293,18 +288,10 @@ This file contains features specific to Professional Services Automation (PSA) p
 | project_sign_off | Project Sign-off | Formal sign-off process for project completion |
 | project_lessons_learned | Lessons Learned | Capture and document lessons learned from projects |
 | project_post_mortem | Project Post-Mortem | Post-project analysis and review |
-| project_archiving | Project Archiving | Archive completed projects for future reference |
-| project_duplication | Project Duplication | Duplicate existing projects as templates |
 | project_import_export | Project Import/Export | Import/export project data |
 | project_integration | Project Integration | Integration with other business systems |
 | project_api | Project API | API access for project management functionality |
 | project_mobile | Project Mobile Access | Mobile access to project management features |
-| project_offline | Project Offline Access | Work on projects when offline |
-| project_sync | Project Synchronization | Sync project data across devices |
-| project_backup | Project Backup | Backup project data and configurations |
-| project_restore | Project Restore | Restore project data from backups |
-| project_security | Project Security | Security controls for project access and data |
-| project_permissions | Project Permissions | Granular permissions for project access |
 | project_audit_trail | Project Audit Trail | Track all changes and activities within projects |
 | project_time_tracking | Project Time Tracking | Track time spent on project tasks |
 | project_billing | Project Billing | Bill clients for project work |
@@ -316,10 +303,3 @@ This file contains features specific to Professional Services Automation (PSA) p
 | project_estimates | Project Estimates | Create detailed project estimates |
 | project_scope | Project Scope Management | Define and manage project scope |
 | scope_creep | Scope Creep Management | Track and manage scope changes |
-| project_quality | Project Quality Management | Ensure project deliverables meet quality standards |
-| quality_checklists | Quality Checklists | Checklists for quality assurance |
-| project_deliverables | Project Deliverables | Track and manage project deliverables |
-| deliverable_approval | Deliverable Approval | Approval process for project deliverables |
-| project_handover | Project Handover | Formal handover process for completed projects |
-| project_warranty | Project Warranty | Track warranty periods for project deliverables |
-| project_maintenance | Project Maintenance | Ongoing maintenance for project deliverables |
