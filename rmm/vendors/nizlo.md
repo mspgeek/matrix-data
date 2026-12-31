@@ -4,7 +4,7 @@ type: rmm
 ## Nizlo
 - id: nizlo_rmm
 - website: https://nizlo.com/
-- last_updated_date: 11/21/2026
+- last_updated_date: 2026-11-21
 - defaultVisible: false
 
 ### Features
@@ -142,7 +142,7 @@ type: rmm
   > Core and Scale include unlimited RMM endpoints; backup endpoints have separate allowances and pricing.
 - per_user: false
 - per_technician: true
-  > Core is $59/month per workspace and Scale is $79/month per workspace. Both include one technician and unlimited RMM endpoints. Additional technicians are $10/month each. Source: https://nizlo.com/pricing (checked November 25, 2026).
+  > Plans are priced per workspace and include one technician and unlimited RMM endpoints. Additional technicians are charged individually. See https://nizlo.com/pricing (checked November 25, 2026).
 - tiered_pricing: true
 - all_inclusive: false
 - free_trial: true
