@@ -36,8 +36,8 @@ type: rmm
   > FlowSuite Business Android companion for computers, alerts, approvals, authorized remote sessions and FlowPSA ticket work. Available on Google Play.
 - api_access: true
   > Operator REST API and MCP server with bounded API keys.
-- self_service_portal: true
-  > Included when paired with FlowPSA (FlowSuite).
+- self_service_portal: Add-on
+  > Available with the optional FlowPSA add-on (FlowSuite).
 - reporting: true
 - automation: true
   > Governed automation and optional AI assistance (off by default; opt-in per portal).
@@ -100,8 +100,8 @@ type: rmm
   > OS update compliance with age reporting and full action audit trail.
 - siem_integration: false
 
-- built_in_psa: true
-  > Optional FlowPSA add-on (FlowSuite: FlowRMM + FlowPSA starts at $150/month).
+- built_in_psa: Add-on
+  > Optional FlowPSA add-on (FlowSuite: FlowRMM + FlowPSA).
 - connectwise_manage: false
 - datto_autotask: false
 - halo_psa: false
@@ -143,7 +143,7 @@ type: rmm
 - report_export: true
 
 - per_device: true
-  > $100/month minimum or $1 per enrolled endpoint/month, whichever is more (monitoring & alerts included; optional per-endpoint add-ons).
+  > Priced per enrolled endpoint with a minimum monthly charge. Monitoring and alerts are included; optional add-ons are also priced per endpoint.
 - per_user: false
 - per_technician: false
 - tiered_pricing: false
@@ -153,4 +153,4 @@ type: rmm
 - money_back: false
 - contract_required: false
 - minimum_commitment: true
-  > $100/month minimum ($150/month for FlowRMM + FlowPSA).
+  > Minimum monthly charge; it is higher when FlowPSA is included. See https://flowrmm.com/pricing.
