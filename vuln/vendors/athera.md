@@ -3,8 +3,9 @@ type: vuln
 
 ## Athera
 - id: athera
-- website: https://www.secopsolution.com/vulnerability-management
-- defaultVisible: true
+- website: https://www.secopsolution.com/athera
+- last_updated_date: 2026-12-31
+- defaultVisible: false
 
 ### Features
 - public_private: Private
@@ -18,4 +19,3 @@ type: vuln
 - unauthenticated_scanning: true
 - multi_tenant_management: true
 - remediation_prioritization: true
-- patch_management: true
